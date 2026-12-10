@@ -36,6 +36,13 @@ An end-to-end retail sales analysis project using the Sample Superstore dataset.
 - Higher discount levels were associated with substantial losses in several discount groups.
 - Certain products generated significant losses and may require pricing or product-level review.
 
+
+## Interactive Tableau Dashboard
+
+Explore the published interactive dashboard:
+
+[View Retail Sales Performance Dashboard on Tableau Public](https://public.tableau.com/views/project1dashboard_17969080751560/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## Project Structure
 
 - `retail_sales_analysis.py` — Python analysis
